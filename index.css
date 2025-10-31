@@ -1,0 +1,92 @@
+.logo{
+    width: 170px;
+    height: 100px;
+    display: flex;    
+}
+.logo img{
+    width: 100%;
+    align-items: flex-end;
+    justify-content: left;
+    padding-left: 20px;   
+}
+body audio{
+    color: brown;
+}
+section{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(191, 239, 184);
+    width: 125%;
+    padding-left: 0%;
+    justify-content: center;
+}
+b{
+    color: rgb(255, 0, 0);
+}
+.text-center{
+    margin: 0;
+
+    justify-content: center;
+    text-align: justify;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(246, 248, 248);
+    margin-right: 17%;
+    font-size: larger;
+    padding-left: 100px;
+}
+h4{
+    color: rgb(255, 0, 47);
+}
+h3{
+    color: darkgreen;
+}
+h1{
+    color: rgb(84, 8, 156);
+}
+h2{
+    color: blueviolet;
+}
+body img{
+    width: 92%;
+    justify-content: center;
+
+}
+body video{
+    width: 30%;
+}
+.directions{
+    justify-content: space-between;
+    
+}
+.keys{
+    justify-content: space-between;
+}
+.nav{
+    justify-content: space-between;
+}
+button{
+    background-color: rgb(87, 240, 87);
+    cursor: pointer;
+    border-radius: 15px;
+}
+footer{
+    background-color: rgb(163, 223, 182);
+    width: 125%;
+    padding-left: 0px;
+}
+.contact{
+     background-color: rgb(246, 248, 248);
+     padding-left: 10px;
+}
+.icons img{
+ width: 50px;
+ height: 50px;
+ margin: 10px;
+ border-radius: 10px;
+ transition: 0.2s;   
+
+}
+.icons img:hover{
+    transform: scale(1.15);
+    opacity: 0.9;
+}
